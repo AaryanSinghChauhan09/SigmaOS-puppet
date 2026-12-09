@@ -1,5 +1,10 @@
 //! SigmaOS-puppet — backend-dispatch library.
+//!
+//! Plus a Puppet model: puppet.conf INI parser and a manifest DSL
+//! subset (node/class/define/if + resources) with catalog flattening
+//! and validation.
 #![forbid(unsafe_code)]
+pub mod puppet;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
