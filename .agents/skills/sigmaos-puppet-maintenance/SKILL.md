@@ -1,6 +1,6 @@
 ---
 name: sigmaos-puppet-maintenance
-description: Maintain SigmaOS-puppet (system): Puppet
+description: "Maintain SigmaOS-puppet (system): Puppet"
 ---
 
 # SigmaOS-puppet Maintenance & Parity Skill
