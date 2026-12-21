@@ -3,7 +3,7 @@ name = "SigmaOS-puppet"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Puppet"
+description = "Puppet model — puppet.conf INI, manifest resource-subset parser"
 upstream = []
 
 [contract]
