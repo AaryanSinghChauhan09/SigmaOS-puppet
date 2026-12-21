@@ -7,7 +7,7 @@ description = "Puppet model — puppet.conf INI, manifest resource-subset parser
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-puppet"]
 depends_on = []
 
 [maturity]
