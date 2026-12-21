@@ -1,6 +1,6 @@
 # SigmaOS-puppet
 
-- **Description:** Puppet
+- **Description:** Puppet model — puppet.conf INI, manifest resource-subset parser
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~1061 non-empty LOC
 - **Tests:** `tests/` present
