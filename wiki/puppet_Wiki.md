@@ -4,7 +4,7 @@ Puppet
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-puppet`
 - **Maturity:** Implemented
 - **Language:** rust
 
