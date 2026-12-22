@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Puppet
+- **Description:** Puppet model — puppet.conf INI, manifest resource-subset parser
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-puppet` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
